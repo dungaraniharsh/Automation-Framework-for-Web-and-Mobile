@@ -1,0 +1,16 @@
+# Unified config for local and cloud runs
+app:
+  web_url: "https://example.com"
+  android_apk: "./apps/sample-android.apk"
+  ios_app: "./apps/sample-ios.zip"
+
+local:
+  selenium_url: "http://localhost:4444/wd/hub"
+  appium_server: "http://localhost:4723/wd/hub"
+
+browserstack:
+  enable: false
+  username: "${BROWSERSTACK_USERNAME}"
+  access_key: "${BROWSERSTACK_ACCESS_KEY}"
+  project: "Perf-Auto-Framework"
+  build: "ci-build-1"
